@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-01",
+  "donors": [
+    {
+      "id": 1,
+      "name": "沫龙",
+      "qq": "3661435688",
+      "avatar": "avatars/1.webp"
+    },
+    {
+      "id": 2,
+      "name": "未知",
+      "qq": "463772122",
+      "avatar": "avatars/2.webp"
+    },
+    {
+      "id": 3,
+      "name": "🌈蓝沫🐾",
+      "qq": "75233854",
+      "avatar": "avatars/3.webp"
+    }
+  ]
+}
